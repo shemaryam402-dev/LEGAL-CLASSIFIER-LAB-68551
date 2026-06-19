@@ -1,0 +1,5 @@
+combo,train_time_sec,infer_time_sec,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted
+LogReg_TFIDF,0.044435199932195246,0.0010940000647678971,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+LogReg_BoW,0.037341900053434074,0.0006766000296920538,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+NaiveBayes_BoW,0.007601199904456735,0.0004501000512391329,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+NaiveBayes_TFIDF,0.006107600056566298,0.0006351999472826719,1.0,1.0,1.0,1.0,1.0,1.0,1.0

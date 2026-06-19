@@ -1,0 +1,21 @@
+{
+  "random_seed": 42,
+  "test_size": 0.2,
+  "max_features": 5000,
+  "model_1": {
+    "name": "LogisticRegression",
+    "vectorizer": "tfidf",
+    "C": 1.0,
+    "max_iter": 1000,
+    "solver": "lbfgs"
+  },
+  "model_2": {
+    "name": "MultinomialNB",
+    "vectorizer": "bow",
+    "alpha": 1.0
+  },
+  "hyperparameter_experiment": {
+    "param_name": "C",
+    "values": [0.01, 0.1, 1.0, 10.0, 100.0]
+  }
+}
